@@ -118,6 +118,27 @@
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) fermer(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermer(); });
 
+  /* Accueil : halo lumineux ambré qui suit la souris (ordinateur seulement, coupé si moins d'animations demandé) */
+  var hero = $('.hero');
+  if (hero && window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var lx = 0, ly = 0, cx = 0, cy = 0, rafHalo = 0, init = false;
+    var bouger = function () {
+      cx += (lx - cx) * 0.18; cy += (ly - cy) * 0.18;
+      hero.style.setProperty('--lx', cx.toFixed(1) + 'px');
+      hero.style.setProperty('--ly', cy.toFixed(1) + 'px');
+      rafHalo = (Math.abs(lx - cx) + Math.abs(ly - cy) > 0.5) ? requestAnimationFrame(bouger) : 0;
+    };
+    hero.addEventListener('pointermove', function (e) {
+      var r = hero.getBoundingClientRect();
+      lx = e.clientX - r.left; ly = e.clientY - r.top;
+      if (!init) { cx = lx; cy = ly; init = true; }
+      hero.classList.add('lumiere-on');
+      if (!rafHalo) rafHalo = requestAnimationFrame(bouger);
+    });
+    hero.addEventListener('pointerleave', function () { hero.classList.remove('lumiere-on'); init = false; });
+  }
+
   /* Section visible soulignée dans le menu */
   var liens = {};
   nav.querySelectorAll(':scope > a, :scope > .ap-deroule > a').forEach(function (a) {
