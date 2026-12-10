@@ -11,8 +11,8 @@ var SITE = {
   /* Numéro WhatsApp au format international, sans + ni espaces (ex. '22890000000').
      Vide tant que le client ne l'a pas donné : les boutons ouvrent alors WhatsApp
      sans destinataire, avec le message prérempli. */
-  whatsapp: '',
-  telephone: 'à confirmer',
+  whatsapp: '22893009499',
+  telephone: '+228 93 00 94 99',
   email: 'à confirmer',
   adresse: 'Kpalimé, Togo (adresse à confirmer)',
   horaires: 'Du lundi au samedi (horaires à confirmer)'
@@ -100,7 +100,7 @@ var FAQ = [
 /* Crédits photos (licence Unsplash). Pinterest a servi d'inspiration pour l'ambiance uniquement :
    ses images appartiennent à leurs auteurs et ne sont pas reprises sur le site. */
 var CREDITS = [
-  { auteur: 'Agustín Pimentel', lien: 'https://unsplash.com/photos/man-in-orange-vest-uses-surveying-equipment-outdoors-l2_XkKXObm0', sujet: 'accueil' },
+  { auteur: 'Morgan Von Gunten', lien: 'https://unsplash.com/photos/G-YbAOA6qqQ', sujet: 'accueil' },
   { auteur: 'Nazmul ahsan Meraz', lien: 'https://unsplash.com/photos/man-using-a-surveying-instrument-in-a-field-F5VewOu-3Jo', sujet: 'levé topographique' },
   { auteur: 'Valerie V', lien: 'https://unsplash.com/photos/man-in-black-and-yellow-jacket-wearing-red-helmet-holding-black-and-white-stick-PDjpA1yeonw', sujet: 'bornage' },
   { auteur: 'Valerie V', lien: 'https://unsplash.com/photos/a-tripod-with-a-camera-attached-to-it-in-front-of-a-construction-site-OO4laKg2HS0', sujet: 'implantation' },

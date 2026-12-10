@@ -32,7 +32,7 @@ Les textes fixes (accueil, à propos) sont dans `index.html`.
 
 ## À demander au client
 
-- [ ] Numéro WhatsApp et téléphone (les boutons ouvrent WhatsApp sans destinataire tant que `SITE.whatsapp` est vide)
+- [x] Numéro WhatsApp et téléphone : +228 93 00 94 99 (donné le 10/12/2026)
 - [ ] Adresse précise du bureau, horaires, e-mail
 - [ ] Forme juridique (SARL, SARLU, entreprise individuelle…), RCCM, NIF
 - [ ] Nom et qualification du géomètre responsable, agrément ou inscription à l'ordre des géomètres
