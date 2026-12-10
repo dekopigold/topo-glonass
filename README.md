@@ -1,6 +1,6 @@
 # Topo Glonass · Mesurer juste, construire sereinement
 
-Site vitrine de **Topo Glonass**, agence de topographie (Lomé, Togo).
+Site vitrine de **Topo Glonass**, agence de topographie (Kpalimé, Togo).
 
 **En ligne : [dekopigold.github.io/topo-glonass](https://dekopigold.github.io/topo-glonass/)**
 
@@ -39,7 +39,7 @@ Les textes fixes (accueil, à propos) sont dans `index.html`.
 - [ ] Histoire de l'agence (année de création, nombre de projets, clients références)
 - [ ] Liste réelle des services : le service drone est marqué « à confirmer »
 - [ ] Délai de devis (le site dit « 48 h, à confirmer ») et fourchettes de prix si le client veut les afficher
-- [ ] Zone d'intervention (Lomé seulement, Maritime, tout le Togo ?)
+- [ ] Zone d'intervention (Kpalimé seulement, région des Plateaux, tout le Togo ?)
 - [ ] Logo officiel (SVG ou PNG transparent) : `img/logo.svg` est un logo provisoire
 - [ ] Vraies photos de l'équipe, du matériel et de chantiers, pour remplacer les photos Unsplash
 - [ ] Réseaux sociaux (Facebook, TikTok, LinkedIn)
@@ -58,7 +58,7 @@ Les textes fixes (accueil, à propos) sont dans `index.html`.
 
 ## Référencement Google
 
-Déjà en place : titre et description avec « géomètre », « topographe », « Lomé », « levé », « bornage » ; URL canonique ; aperçu de partage (WhatsApp, Facebook) ; données structurées (agence, site, FAQ) ; `sitemap.xml` et `robots.txt`.
+Déjà en place : titre et description avec « géomètre », « topographe », « Kpalimé », « levé », « bornage » ; URL canonique ; aperçu de partage (WhatsApp, Facebook) ; données structurées (agence, site, FAQ) ; `sitemap.xml` et `robots.txt`.
 
 À faire une fois :
 

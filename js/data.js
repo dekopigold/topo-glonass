@@ -14,7 +14,7 @@ var SITE = {
   whatsapp: '',
   telephone: 'à confirmer',
   email: 'à confirmer',
-  adresse: 'Lomé, Togo (adresse à confirmer)',
+  adresse: 'Kpalimé, Togo (adresse à confirmer)',
   horaires: 'Du lundi au samedi (horaires à confirmer)'
 };
 
@@ -93,7 +93,7 @@ var FAQ = [
   { q: "Pourquoi faire appel à un géomètre avant d'acheter un terrain ?", r: "Pour vérifier que la surface et les limites vendues correspondent à la réalité, et que le terrain n'empiète pas sur une voie ou une parcelle voisine. C'est la meilleure protection contre les litiges." },
   { q: 'Combien coûte un levé topographique ?', r: "Le prix dépend de la surface, de l'accès et du type de plan demandé. Envoyez-nous la localisation et la surface approximative sur WhatsApp pour recevoir un devis (tarifs à confirmer)." },
   { q: "Quels papiers faut-il préparer ?", r: "Une pièce d'identité, le reçu ou la convention de vente, et tout ancien plan du terrain si vous en avez un. Pour une demande de titre foncier, nous vous indiquons la liste complète." },
-  { q: 'Intervenez-vous hors de Lomé ?', r: "Oui, sur demande, dans tout le pays. Les frais de déplacement sont indiqués dans le devis (zone d'intervention à confirmer)." },
+  { q: 'Intervenez-vous hors de Kpalimé ?', r: "Oui, sur demande, dans tout le pays. Les frais de déplacement sont indiqués dans le devis (zone d'intervention à confirmer)." },
   { q: 'Quelle est la différence entre bornage et levé topographique ?', r: "Le levé décrit le terrain (relief, constructions, limites existantes). Le bornage fixe les limites de la propriété avec des bornes posées au sol, souvent en présence des voisins." }
 ];
 
