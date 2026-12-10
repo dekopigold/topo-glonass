@@ -95,8 +95,8 @@ p { margin: 0 0 1em; }
 @media (min-width: 980px) { .hero-voile { background: linear-gradient(90deg, rgba(10, 30, 42, .92) 0%, rgba(10, 30, 42, .7) 42%, rgba(10, 30, 42, .1) 75%), linear-gradient(0deg, rgba(10, 30, 42, .6), transparent 40%), var(--courbes); background-size: cover, cover, 520px; } }
 .hero-lumiere { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .5s;
   background:
-    radial-gradient(260px circle at var(--lx, 50%) var(--ly, 50%), rgba(255, 214, 140, .30), transparent 70%),
-    radial-gradient(620px circle at var(--lx, 50%) var(--ly, 50%), rgba(245, 158, 11, .16), transparent 72%);
+    radial-gradient(260px circle at var(--lx, 50%) var(--ly, 50%), rgba(255, 214, 140, .40), transparent 70%),
+    radial-gradient(620px circle at var(--lx, 50%) var(--ly, 50%), rgba(245, 158, 11, .22), transparent 72%);
   mix-blend-mode: screen; }
 .hero.lumiere-on .hero-lumiere { opacity: 1; }
 .hero-contenu { position: relative; padding: 130px 0 56px; }
