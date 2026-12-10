@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dekopigold.github.io/topo-glonass/sitemap.xml

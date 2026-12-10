@@ -1,0 +1,77 @@
+/* Animations PME (avec js/animations-pme.js). Couleurs du site à régler ici :
+   --ap-accent : anneau du curseur, contour du focus ; --ap-halo : lumière sur les cartes ; --ap-fond / --ap-texte : bouton « haut de page ».
+   Charger ce fichier AVANT le CSS du site, puis redéfinir dans le CSS du site ce qui doit changer (:root { --ap-accent: … }, forme du menu déroulant…). */
+:where(:root) { --ap-accent: #c8a24a; --ap-fond: #1d2433; --ap-texte: #fff; --ap-halo: rgba(200, 162, 74, .16); --ap-courbe: cubic-bezier(.16, 1, .3, 1); }
+
+/* 9. Défilement doux */
+@media (prefers-reduced-motion: no-preference) {
+  html.ap-doux { scroll-behavior: smooth; }
+}
+html.ap-doux { scroll-padding-top: var(--ap-entete, 88px); }
+
+/* 5. Menu collant : ombre douce dès qu'on descend */
+.ap-entete { transition: box-shadow .3s; }
+.ap-defile .ap-entete { box-shadow: 0 8px 24px rgba(20, 28, 45, .12); }
+
+/* 6. Appui : le bouton s'enfonce un peu */
+.ap-appui { scale: .96; transition: scale .12s; }
+
+/* 4. Apparition : glissement de 24 px, jamais d'opacité à 0 */
+.ap-glisse { translate: 0 24px; transition: translate .7s var(--ap-courbe) var(--ap-delai, 0ms); }
+.ap-glisse.ap-entre { translate: 0 0; }
+
+/* 7. Menu déroulant (grand écran ; sur téléphone seul le lien principal reste) */
+.ap-deroule { position: relative; display: inline-flex; align-items: center; }
+html:not(.ap-bureau) .ap-deroule { display: contents; } /* téléphone : le lien reste un lien du menu comme les autres */
+.ap-deroule-btn { display: none; }
+.ap-deroule-menu { display: none; }
+/* variante « plat » : sur téléphone, les sous-liens restent dans le menu comme des liens ordinaires */
+html:not(.ap-bureau) .ap-deroule--plat .ap-deroule-menu, html:not(.ap-bureau) .ap-deroule--plat .ap-deroule-menu li { display: contents; }
+.ap-bureau .ap-deroule-btn { display: grid; place-items: center; width: 22px; height: 32px; margin-left: 2px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.ap-deroule-btn svg { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s var(--ap-courbe); }
+.ap-bureau .ap-deroule-menu {
+  display: block; position: absolute; top: calc(100% + 8px); left: 50%; min-width: 200px; margin: 0; padding: 8px; list-style: none; z-index: 70;
+  background: #fff; border: 1px solid rgba(20, 28, 45, .08); border-radius: 12px; box-shadow: 0 14px 34px rgba(20, 28, 45, .16);
+  opacity: 0; visibility: hidden; transform: translate(-50%, -6px); transition: opacity .2s, transform .25s var(--ap-courbe), visibility 0s .25s;
+}
+.ap-deroule-menu::before { content: ""; position: absolute; inset: -12px 0 auto; height: 12px; } /* pont : le menu ne se ferme pas entre le lien et la liste */
+.ap-bureau .ap-deroule .ap-deroule-menu a { display: block; margin: 0; padding: 9px 12px; border: 0; border-radius: 8px; color: #1d2433; font-size: .9375rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.ap-bureau .ap-deroule .ap-deroule-menu a::after { display: none !important; }
+.ap-bureau .ap-deroule .ap-deroule-menu a:hover, .ap-bureau .ap-deroule .ap-deroule-menu a:focus-visible { background: rgba(20, 28, 45, .06); color: var(--ap-accent); }
+.ap-bureau .ap-deroule.ap-ouvert .ap-deroule-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .2s, transform .25s var(--ap-courbe), visibility 0s; }
+.ap-deroule.ap-ouvert .ap-deroule-btn svg { transform: rotate(180deg); }
+@media (hover: hover) {
+  .ap-bureau .ap-deroule:hover .ap-deroule-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .2s, transform .25s var(--ap-courbe), visibility 0s; }
+  .ap-deroule:hover .ap-deroule-btn svg { transform: rotate(180deg); }
+}
+
+/* 2 et 3. Halo et carte inclinée (souris seulement) */
+.ap-relatif { position: relative; }
+html.ap-souris .ap-incline.ap-incline { transform: perspective(900px) rotateX(var(--ap-rx, 0deg)) rotateY(var(--ap-ry, 0deg)) translateY(-3px); transition: transform .12s linear, box-shadow .2s; }
+.ap-souris .ap-halo::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 3; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(380px circle at var(--ap-mx, 50%) var(--ap-my, 50%), var(--ap-halo), transparent 60%);
+}
+.ap-souris .ap-halo:hover::after { opacity: 1; }
+
+/* 8. Curseur : un anneau qui suit la flèche */
+.ap-curseur { position: fixed; top: 0; left: 0; width: 32px; height: 32px; margin: -16px 0 0 -16px; border: 1.5px solid var(--ap-accent); border-radius: 50%;
+  pointer-events: none; z-index: 9999; opacity: 0; transition: opacity .2s, width .2s ease-out, height .2s ease-out, margin .2s ease-out, background-color .2s; }
+.ap-curseur.ap-vu { opacity: .9; }
+.ap-curseur.ap-lien { width: 52px; height: 52px; margin: -26px 0 0 -26px; background: var(--ap-halo); }
+
+/* 10. Bouton « haut de page » (au-dessus du bouton WhatsApp flottant, placé par le script) */
+.ap-haut { position: fixed; right: 20px; bottom: 16px; z-index: 55; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--ap-fond); color: var(--ap-texte); box-shadow: 0 6px 18px rgba(20, 28, 45, .25);
+  opacity: 0; visibility: hidden; translate: 0 10px; transition: opacity .25s, translate .3s ease-out, visibility 0s .3s; }
+.ap-haut.ap-vu { opacity: 1; visibility: visible; translate: 0 0; transition: opacity .25s, translate .3s ease-out, visibility 0s; }
+.ap-haut:focus-visible { outline: 3px solid var(--ap-accent); outline-offset: 3px; }
+.ap-haut svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 600px) { .ap-haut { right: 16px; width: 42px; height: 42px; } }
+
+/* Moins de mouvement : rien ne glisse */
+@media (prefers-reduced-motion: reduce) {
+  .ap-haut, .ap-haut.ap-vu, .ap-deroule-menu, .ap-entete { transition: none !important; translate: none; }
+  .ap-glisse { translate: none; }
+  .ap-curseur { display: none; }
+}
