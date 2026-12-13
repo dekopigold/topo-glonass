@@ -1,7 +1,7 @@
 /* Animations PME (avec js/animations-pme.js). Couleurs du site à régler ici :
    --ap-accent : anneau du curseur, contour du focus ; --ap-halo : lumière sur les cartes ; --ap-fond / --ap-texte : bouton « haut de page ».
    Charger ce fichier AVANT le CSS du site, puis redéfinir dans le CSS du site ce qui doit changer (:root { --ap-accent: … }, forme du menu déroulant…). */
-:where(:root) { --ap-accent: #c8a24a; --ap-fond: #1d2433; --ap-texte: #fff; --ap-halo: rgba(200, 162, 74, .16); --ap-courbe: cubic-bezier(.16, 1, .3, 1); }
+:where(:root) { --ap-accent: #e8602c; --ap-fond: #14283f; --ap-texte: #fff; --ap-halo: rgba(184, 139, 84, .16); --ap-courbe: cubic-bezier(.16, 1, .3, 1); }
 
 /* 9. Défilement doux */
 @media (prefers-reduced-motion: no-preference) {
