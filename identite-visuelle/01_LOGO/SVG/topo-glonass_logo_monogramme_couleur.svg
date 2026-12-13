@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 212 112" role="img" aria-label="TG">
+<title>TG</title>
+<defs><clipPath id="cap"><rect x="-20" y="0" width="3000" height="100"/></clipPath></defs>
+<g transform="translate(0 0) scale(1)">
+<g clip-path="url(#cap)" fill="none" stroke="#14283F" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M0 7H80M40 0V100"/>
+</g>
+</g>
+<g transform="translate(100 0) scale(1)">
+<g clip-path="url(#cap)" fill="none" stroke="#14283F" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M74.66 14.78A43 43 0 1 0 93 50H52"/>
+</g>
+<circle cx="87.97" cy="29.81" r="6.5" fill="#E8602C"/>
+</g>
+</svg>

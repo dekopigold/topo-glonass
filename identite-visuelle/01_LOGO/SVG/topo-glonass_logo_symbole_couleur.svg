@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 203 203" role="img" aria-label="TOPO GLONASS">
+<title>TOPO GLONASS</title>
+<defs><clipPath id="cap"><rect x="-20" y="0" width="3000" height="100"/></clipPath></defs>
+<g transform="translate(-24.5 -24.5) scale(1)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="#14283F" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="#14283F"/>
+<circle cx="198.41" cy="80.05" r="12" fill="#E8602C"/>
+</g>
+</svg>

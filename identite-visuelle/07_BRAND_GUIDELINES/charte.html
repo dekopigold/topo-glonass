@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>TOPO GLONASS : charte graphique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--primary:#14283F;--secondary:#B88B54;--accent:#E8602C;--dark:#1B1F24;--steel:#59636F;--light:#E7E1D3;--bg:#F7F4EC;--white:#fff;
+--display:'Jost','Century Gothic',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:#888;font-family:var(--body);color:var(--dark);-webkit-font-smoothing:antialiased}
+.page{width:297mm;height:210mm;background:var(--bg);position:relative;overflow:hidden;page-break-after:always;break-after:page;
+ padding:15mm 17mm 14mm;display:flex;flex-direction:column;margin:0 auto}
+.page.cov{background:var(--primary);color:var(--bg);justify-content:center;align-items:center;text-align:center;padding:0}
+.head{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--steel);margin-bottom:6mm}
+h2{font-family:var(--display);font-weight:500;font-size:34px;line-height:1.1;letter-spacing:-.01em;margin-bottom:6mm;color:var(--primary)}
+h3{font-family:var(--display);font-weight:500;font-size:19px;margin:12px 0 5px;color:var(--primary)}
+h3:first-child{margin-top:0}
+p{font-size:13.5px;line-height:1.55;margin-bottom:9px;max-width:600px}
+.lead{font-size:18px;line-height:1.5;max-width:760px;margin-bottom:10mm;font-family:var(--display)}
+.foot{position:absolute;left:17mm;right:17mm;bottom:8mm;display:flex;justify-content:space-between;font-size:9.5px;color:var(--steel)}
+.body{flex:1;min-height:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12mm;align-items:start}
+.art{display:flex;align-items:center;justify-content:center}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{border-radius:10px;overflow:hidden;position:relative;display:flex;flex-direction:column;background:var(--white)}
+.tile.prim{background:var(--primary)}.tile.dark{background:var(--dark)}.tile.light{background:var(--light)}
+.tile.ocre{background:var(--secondary)}.tile.orange{background:var(--accent)}
+.tv{height:138px;display:flex;align-items:center;justify-content:center;padding:10px}
+.g3 .tv{height:150px}
+figcaption{padding:0 14px 14px;font-size:12px;line-height:1.4;opacity:.92}figcaption b{display:block;font-size:13px;margin-bottom:2px}
+.tile.bad .tv{height:150px}
+.tile.bad .x{position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1.5px),rgba(27,31,36,.55) 50%,transparent calc(50% + 1.5px));pointer-events:none}
+.tile.bad figcaption{color:var(--dark)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps div{display:flex;flex-direction:column;align-items:flex-start;gap:6px;background:var(--white);border-radius:10px;padding:18px}
+.steps b{font-family:var(--display);font-size:18px;margin-top:6px;color:var(--primary)}.steps span{font-size:12.5px;line-height:1.45}
+.note2{font-size:12px;color:var(--steel);margin-top:7mm;max-width:900px}
+.hero1{background:var(--white);border-radius:12px;display:flex;align-items:center;justify-content:center;height:300px}
+.tbl{border-collapse:collapse;width:100%;font-size:12.5px;background:var(--white)}
+.tbl th{text-align:left;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--steel);padding:8px 10px;border-bottom:1.5px solid var(--primary)}
+.tbl td{padding:8px 10px;border-bottom:1px solid #0001}
+.hier td:last-child{white-space:nowrap}
+.vals{margin:0 0 0 18px;font-size:13.5px;line-height:1.6}
+.promise{margin-top:14px;background:var(--primary);color:var(--bg);border-radius:10px;padding:18px 20px}
+.promise small{color:var(--bg);opacity:.75;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.promise p{font-family:var(--display);font-size:24px;line-height:1.2;margin:6px 0 0}
+.toc{list-style:none;margin-top:12px;max-width:420px}.toc li{display:flex;justify-content:space-between;border-bottom:1px solid #0002;padding:6px 0;font-size:13px}
+.toc i{font-style:normal;color:var(--steel)}
+.swatches{display:flex;height:105mm;border-radius:12px;overflow:hidden}
+.swatches div{padding:14px;display:flex;flex-direction:column;justify-content:flex-end;font-size:11px;line-height:1.5}
+.swatches b{font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.prop{display:flex;height:22mm;border-radius:10px;overflow:hidden;font-size:11px;font-weight:600}
+.prop div{padding:10px;display:flex;align-items:flex-end}
+.aa{font-size:118px;line-height:1}small{font-size:10.5px;letter-spacing:.06em;color:var(--steel)}
+.alpha{font-size:17px;line-height:1.5;margin-top:10px;max-width:none}.use{font-size:12px;color:var(--steel)}
+code{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;background:#0000000d;padding:1px 4px;border-radius:3px}
+.ba{background:var(--white);border-radius:10px;padding:12px 16px;margin-bottom:10px;border-left:4px solid var(--steel)}
+.ba.ok{border-left-color:var(--primary)}.ba p{margin:4px 0 0;font-size:14px}
+.cover{display:flex;flex-direction:column;align-items:center}.ct{font-family:var(--display);font-size:34px;letter-spacing:.24em;text-transform:uppercase;margin-top:30mm;max-width:none}
+.cs{font-size:13px;opacity:.7;letter-spacing:.1em;margin-top:4mm;max-width:none}.cn{position:absolute;bottom:14mm;font-size:11px;opacity:.6;max-width:none}
+.apps{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:10mm;align-items:start}
+.mock{box-shadow:0 14px 26px -10px rgba(0,0,0,.3);background:var(--white)}
+.card1{width:240px;height:155px;border-radius:5px;padding:16px;display:flex;flex-direction:column;justify-content:space-between}.card1.prim{background:var(--primary)}
+.card1 small{color:inherit;opacity:.7;font-size:9px}.cc{font-size:10px;line-height:1.5;color:var(--dark)}
+.a4{width:195px;height:276px;padding:18px}.lines{margin-top:50px}.lines i{display:block;height:5px;background:#0002;margin-bottom:8px;border-radius:2px}
+.env{width:260px;height:130px;padding:16px}
+.cap{font-size:11.5px;line-height:1.45;color:var(--steel);margin-top:10px;max-width:260px}
+.apps2{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:10mm;align-items:start}
+.site{width:100%;height:210px;border-radius:8px;overflow:hidden;background:var(--bg)}.sh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px}
+.sb{background:var(--primary);color:var(--bg);padding:34px 18px;height:140px}.sb p{font-family:var(--display);font-size:22px;line-height:1.15;margin:0;max-width:230px}
+.ico .av{width:100px;height:100px;border-radius:50%;background:var(--primary);color:var(--bg);display:flex;align-items:center;justify-content:center}
+.appi{margin-top:14px;width:92px;height:92px;border-radius:21px;overflow:hidden;box-shadow:0 10px 20px -8px rgba(0,0,0,.35)}
+.banner{height:70px;background:var(--primary);display:flex;align-items:center;justify-content:center;border-radius:6px}
+.post{margin-top:14px;width:120px;height:120px;background:var(--primary);display:flex;align-items:center;justify-content:center;border-radius:4px}
+.apps3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10mm;align-items:start}.apps3>div{display:flex;flex-direction:column;align-items:center}
+.badge1{width:150px;height:238px;border-radius:9px;background:var(--white);box-shadow:0 14px 26px -10px rgba(0,0,0,.3);text-align:center;overflow:hidden}
+.badge1 .bh{background:var(--primary);padding:14px;display:flex;justify-content:center}.badge1 .bp{width:60px;height:60px;border-radius:50%;background:var(--light);margin:14px auto 8px}
+.badge1 b{display:block;font-size:12px}.badge1 small{font-size:9.5px}
+.tree{font-family:ui-monospace,Consolas,monospace;font-size:12px;line-height:1.55;background:var(--white);border-radius:10px;padding:16px 18px;white-space:pre}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="cap"><rect x="-20" y="0" width="3000" height="100"/></clipPath>
+<symbol id="mark" viewBox="-6 -6 203 203"><g transform="translate(-24.5 -24.5) scale(1)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="currentColor"/>
+<circle cx="198.41" cy="80.05" r="12" style="fill:var(--sat,var(--accent))"/>
+</g></symbol>
+<symbol id="logo-h" viewBox="-6 -6 721.6 174"><g transform="translate(-20.78 -20.78) scale(0.85)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="currentColor"/>
+<circle cx="198.41" cy="80.05" r="12" style="fill:var(--sat,var(--accent))"/>
+</g>
+<g transform="translate(200 0) scale(0.7)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M0 7H80M40 0V100"/>
+<path transform="translate(104 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(228 0)" d="M7 0V100M7 7H44A25 25 0 0 1 44 57H7"/>
+<path transform="translate(328 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+</g>
+</g>
+<g transform="translate(200 92) scale(0.7)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M74.66 14.78A43 43 0 1 0 93 50H52"/>
+<path transform="translate(124 0)" d="M7 0V100M0 93H64"/>
+<path transform="translate(212 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(336 0)" d="M7 0V100M77 0V100M7 -4L77 104"/>
+<path transform="translate(444 0)" d="M-5 110L48 0L101 110M16 70H80"/>
+<path transform="translate(564 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+<path transform="translate(658 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+</g>
+</g></symbol>
+<symbol id="logo-v" viewBox="-6 -6 521.6 358"><g transform="translate(160.56 -19.24) scale(0.79)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="currentColor"/>
+<circle cx="198.41" cy="80.05" r="12" style="fill:var(--sat,var(--accent))"/>
+</g>
+<g transform="translate(105 184) scale(0.7)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M0 7H80M40 0V100"/>
+<path transform="translate(104 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(228 0)" d="M7 0V100M7 7H44A25 25 0 0 1 44 57H7"/>
+<path transform="translate(328 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+</g>
+</g>
+<g transform="translate(0 276) scale(0.7)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M74.66 14.78A43 43 0 1 0 93 50H52"/>
+<path transform="translate(124 0)" d="M7 0V100M0 93H64"/>
+<path transform="translate(212 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(336 0)" d="M7 0V100M77 0V100M7 -4L77 104"/>
+<path transform="translate(444 0)" d="M-5 110L48 0L101 110M16 70H80"/>
+<path transform="translate(564 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+<path transform="translate(658 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+</g>
+</g></symbol>
+<symbol id="logotype" viewBox="-6 -6 740 242"><g transform="translate(0 0) scale(1)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M0 7H80M40 0V100"/>
+<path transform="translate(104 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(228 0)" d="M7 0V100M7 7H44A25 25 0 0 1 44 57H7"/>
+<path transform="translate(328 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+</g>
+</g>
+<g transform="translate(0 130) scale(1)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M74.66 14.78A43 43 0 1 0 93 50H52"/>
+<path transform="translate(124 0)" d="M7 0V100M0 93H64"/>
+<path transform="translate(212 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(336 0)" d="M7 0V100M77 0V100M7 -4L77 104"/>
+<path transform="translate(444 0)" d="M-5 110L48 0L101 110M16 70H80"/>
+<path transform="translate(564 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+<path transform="translate(658 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+</g>
+<circle cx="87.97" cy="29.81" r="6.5" style="fill:var(--sat,var(--accent))"/>
+</g></symbol>
+<symbol id="tg" viewBox="-6 -6 212 112"><g transform="translate(0 0) scale(1)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M0 7H80M40 0V100"/>
+</g>
+</g>
+<g transform="translate(100 0) scale(1)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M74.66 14.78A43 43 0 1 0 93 50H52"/>
+</g>
+<circle cx="87.97" cy="29.81" r="6.5" style="fill:var(--sat,var(--accent))"/>
+</g></symbol>
+<symbol id="logo-1" viewBox="-6 -6 923.92 136"><g transform="translate(-15.91 -15.91) scale(0.65)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="currentColor"/>
+<circle cx="198.41" cy="80.05" r="12" style="fill:var(--sat,var(--accent))"/>
+</g>
+<g transform="translate(158 31) scale(0.62)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M0 7H80M40 0V100"/>
+<path transform="translate(104 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(228 0)" d="M7 0V100M7 7H44A25 25 0 0 1 44 57H7"/>
+<path transform="translate(328 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+</g>
+</g>
+<g transform="translate(460.56 31) scale(0.62)">
+<g clip-path="url(#cap)" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M74.66 14.78A43 43 0 1 0 93 50H52"/>
+<path transform="translate(124 0)" d="M7 0V100M0 93H64"/>
+<path transform="translate(212 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(336 0)" d="M7 0V100M77 0V100M7 -4L77 104"/>
+<path transform="translate(444 0)" d="M-5 110L48 0L101 110M16 70H80"/>
+<path transform="translate(564 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+<path transform="translate(658 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+</g>
+</g></symbol>
+<symbol id="icon" viewBox="-6 -6 252 252"><rect width="240" height="240" rx="54" fill="#14283F"/>
+<g transform="translate(36 36) scale(0.7)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="#F7F4EC" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="#F7F4EC"/>
+<circle cx="198.41" cy="80.05" r="12" fill="#E8602C"/>
+</g></symbol>
+<symbol id="mark-bad" viewBox="-6 -6 203 203"><g transform="translate(-24.5 -24.5)"><path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="currentColor" stroke-width="15"/><circle cx="120" cy="120" r="15" fill="currentColor"/><circle cx="214" cy="212" r="12" style="fill:var(--accent)"/></g></symbol>
+</defs></svg>
+<section class="page cov">
+<div class="cover"><svg width="760" height="183" style="color:var(--bg)"><use href="#logo-h"/></svg>
+<p class="ct">Charte graphique</p><p class="cs">Version 1.0 · décembre 2026</p>
+<p class="cn">Les noms, numéros, adresses et sites montrés dans les exemples sont fictifs.</p></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Introduction</span></div><h2>À qui sert cette charte</h2><div class="body">
+<div class="two"><div>
+<p>Cette charte explique comment utiliser le logo, les couleurs et les polices de TOPO GLONASS. Elle sert à toute personne qui crée un support : plan, devis, site, panneau, vêtement, publication.</p>
+<p>Une règle domine toutes les autres : on prend les fichiers du dossier <b>01_LOGO</b>, on ne redessine jamais le logo. Les pages suivantes donnent les mesures exactes pour le placer, le réduire et l'associer aux couleurs.</p>
+<p>En cas de doute sur un support qui n'est pas prévu ici, on garde le fond clair, le logo bleu nuit et beaucoup d'espace autour.</p>
+<ol class="toc">
+<li><span>Notre marque</span><i>3</i></li><li><span>Le logo</span><i>4</i></li><li><span>Les couleurs</span><i>12</i></li>
+<li><span>La typographie</span><i>14</i></li><li><span>Éléments graphiques et ton</span><i>16</i></li>
+<li><span>Applications</span><i>18</i></li><li><span>Fichiers et validation</span><i>21</i></li></ol></div>
+<div class="art"><svg viewBox="0 0 430 420" width="430" height="420"><ellipse cx="215" cy="210" rx="24" ry="16" transform="rotate(-18.0 215 210)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="217" cy="208.5" rx="50" ry="34" transform="rotate(-15.5 217 208.5)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="219" cy="207" rx="78" ry="54" transform="rotate(-13.0 219 207)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="221" cy="205.5" rx="108" ry="76" transform="rotate(-10.5 221 205.5)" fill="none" stroke="#B88B54" stroke-width="1.4"/><ellipse cx="223" cy="204" rx="140" ry="100" transform="rotate(-8.0 223 204)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="225" cy="202.5" rx="172" ry="124" transform="rotate(-5.5 225 202.5)" fill="none" stroke="#B88B54" stroke-width="0.8"/></svg></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>2 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Notre marque</span></div><h2>Précise, rassurante, simple</h2><div class="body">
+<div class="two"><div>
+<h3>Positionnement</h3>
+<p>Pour les propriétaires de terrain, TOPO GLONASS est le cabinet de topographie qui donne des limites sûres à leur parcelle, parce que chaque point est mesuré par satellite et vérifié sur le terrain.</p>
+<h3>Valeurs</h3>
+<ol class="vals"><li>L'exactitude avant la vitesse.</li><li>Des limites claires, pour éviter les litiges.</li><li>Un langage simple pour des gens qui ne sont pas techniciens.</li></ol>
+</div><div>
+<table class="tbl"><tr><th>Nous sommes</th><th>mais pas</th></tr>
+<tr><td>Précis</td><td>froid</td></tr><tr><td>Rassurant</td><td>solennel</td></tr>
+<tr><td>Technique</td><td>inaccessible</td></tr><tr><td>Terrien</td><td>folklorique</td></tr></table>
+<div class="promise"><small>Promesse</small><p>Votre terrain, au centimètre près.</p></div></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>3 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Le point fixé</h2><div class="body">
+<p class="lead">Le G de GLONASS est dessiné comme un viseur : un cercle ouvert, une barre qui va droit au point exact, un satellite dans l'ouverture.</p>
+<div class="steps">
+<div><svg viewBox="24.5 24.5 191.0 191.0" width="170" height="170"><path d="M170.47 47.91A88 88 0 1 0 208 120" fill="none" stroke="var(--primary)" stroke-width="15"/></svg><b>1. Le cercle</b><span>Le G, ouvert sur 55°. Il évoque l'horizon et l'objectif d'un instrument.</span></div>
+<div><svg viewBox="24.5 24.5 191.0 191.0" width="170" height="170"><path d="M170.47 47.91A88 88 0 1 0 208 120" fill="none" stroke="var(--primary)" stroke-width="15"/><path d="M208 120H120" fill="none" stroke="var(--primary)" stroke-width="15"/><circle cx="120" cy="120" r="15" fill="var(--primary)"/></svg><b>2. Le point exact</b><span>La barre mène au point plein : la position mesurée sur le terrain.</span></div>
+<div><svg viewBox="24.5 24.5 191.0 191.0" width="170" height="170"><path d="M170.47 47.91A88 88 0 1 0 208 120" fill="none" stroke="var(--primary)" stroke-width="15"/><path d="M208 120H120" fill="none" stroke="var(--primary)" stroke-width="15"/><circle cx="120" cy="120" r="15" fill="var(--primary)"/><circle cx="198.41" cy="80.05" r="12" fill="var(--accent)"/></svg><b>3. Le satellite</b><span>Le disque orange se loge dans l'ouverture. Il fixe le point : c'est la signature.</span></div></div>
+<p class="note2">Dans le logotype, le G reprend le même geste. Quand le symbole est absent, le satellite se place dans l'ouverture du G.</p></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>4 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Le logo primaire</h2><div class="body">
+<div class="two"><div class="hero1"><svg width="440" height="106" style="color:var(--primary)"><use href="#logo-h"/></svg></div>
+<div><p>Le symbole à gauche, TOPO au-dessus de GLONASS à droite. C'est la version à utiliser par défaut, sur fond clair.</p>
+<p>Le symbole est aussi haut que les deux lignes du nom. Le satellite orange est la seule touche de couleur vive.</p>
+<p>Fichier : <b>topo-glonass_logo_primaire_couleur.svg</b></p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>5 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Les variantes</h2><div class="body">
+<div class="g4"><figure class="tile white" style="color:var(--primary);"><div class="tv"><svg width="200" height="48"><use href="#logo-h"/></svg></div><figcaption><b>Primaire</b>Usage par défaut.</figcaption></figure><figure class="tile white" style="color:var(--primary);"><div class="tv"><svg width="130" height="120"><use href="#logo-v"/></svg></div><figcaption><b>Verticale</b>Affiches, formats carrés.</figcaption></figure><figure class="tile white" style="color:var(--primary);"><div class="tv"><svg width="220" height="42"><use href="#logo-1"/></svg></div><figcaption><b>Horizontale</b>En-têtes, signatures.</figcaption></figure><figure class="tile white" style="color:var(--primary);"><div class="tv"><svg width="190" height="100"><use href="#logotype"/></svg></div><figcaption><b>Logotype seul</b>Quand le symbole fait doublon.</figcaption></figure><figure class="tile white" style="color:var(--primary);"><div class="tv"><svg width="90" height="90"><use href="#mark"/></svg></div><figcaption><b>Symbole</b>Avatar, motif, tampon.</figcaption></figure><figure class="tile white" style="color:var(--primary);"><div class="tv"><svg width="120" height="64"><use href="#tg"/></svg></div><figcaption><b>Monogramme TG</b>Broderie, petits formats.</figcaption></figure><figure class="tile light" style="color:var(--primary);"><div class="tv"><svg width="90" height="90"><use href="#icon"/></svg></div><figcaption><b>Icône réseaux</b>Profils, application.</figcaption></figure><figure class="tile prim" style="color:var(--bg);"><div class="tv"><svg width="200" height="48"><use href="#logo-h"/></svg></div><figcaption><b>Fond sombre</b>Sur bleu nuit ou photo sombre.</figcaption></figure></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>6 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Construction et grille</h2><div class="body">
+<div class="two"><div class="art"><svg viewBox="0 0 700 700" width="470" height="470">
+  <defs><pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#000" stroke-opacity=".08"/></pattern></defs>
+  <rect width="700" height="700" fill="url(#g)"/>
+  <rect x="50.0" y="50.0" width="600.0" height="600.0" fill="none" stroke="var(--accent)" stroke-dasharray="6 6"/>
+  <rect x="150.0" y="150.0" width="400" height="400" fill="none" stroke="var(--accent)" stroke-width=".8" stroke-opacity=".6"/>
+  <g style="color:var(--primary)" transform="translate(98.69 98.69) scale(2.09)"><g transform="translate(0 0) scale(1)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="currentColor"/>
+<circle cx="198.41" cy="80.05" r="12" style="fill:var(--sat,var(--accent))"/>
+</g></g>
+  <circle cx="350" cy="350" r="184.29" fill="none" stroke="var(--accent)" stroke-width=".9"/>
+  <circle cx="350" cy="350" r="200" fill="none" stroke="var(--accent)" stroke-width=".6" stroke-opacity=".6"/>
+  <circle cx="350" cy="350" r="168.59" fill="none" stroke="var(--accent)" stroke-width=".6" stroke-opacity=".6"/>
+  <line x1="50.0" y1="350" x2="650.0" y2="350" stroke="var(--accent)" stroke-width=".8"/>
+  <line x1="350" y1="50.0" x2="350" y2="650.0" stroke="var(--accent)" stroke-width=".8"/>
+  <line x1="350" y1="350" x2="514.21" y2="266.33" stroke="var(--accent)" stroke-width=".8" stroke-dasharray="3 4"/>
+  <line x1="350" y1="350" x2="455.71" y2="199.04" stroke="var(--accent)" stroke-width=".8" stroke-dasharray="3 4"/>
+  <text x="58.0" y="70.0" font-size="14" fill="var(--accent)">x = ¼ de la hauteur du symbole</text>
+  <text x="314" y="412" font-size="13" fill="var(--accent)">point exact</text>
+  <line x1="526.21" y1="266.33" x2="558.0" y2="266.33" stroke="var(--accent)" stroke-width=".6"/>
+  <text x="562.0" y="270.33" font-size="13" fill="var(--accent)">satellite · 27°</text>
+  <line x1="455.71" y1="199.04" x2="558.0" y2="199.04" stroke="var(--accent)" stroke-width=".6"/>
+  <text x="562.0" y="203.04" font-size="13" fill="var(--accent)">ouverture 55°</text>
+</svg></div>
+<div><h3>Le symbole</h3><p>Boîte de 240 unités, centre au milieu. Cercle de rayon 88, trait de 15. Point central de rayon 15. Satellite de rayon 12, placé à 27° au-dessus de la barre. Ouverture du cercle : 55°.</p>
+<h3>Le logotype</h3><p>Lettres tracées à la main : hauteur de capitale 100, trait 14, extrémités plates, espace de 24 entre les lettres. Aucune police n'est nécessaire pour l'afficher.</p>
+<p>Le dessin est produit par un seul programme (<b>build_logo.py</b>) : toutes les variantes en dérivent.</p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>7 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Zone de protection</h2><div class="body">
+<div class="two"><div class="art"><svg viewBox="-80.5 -80.5 870.6 323" width="560" style="color:var(--primary)">
+  <rect x="-40.5" y="-40.5" width="790.6" height="243" fill="none" stroke="var(--accent)" stroke-dasharray="5 5"/>
+  <use href="#logo-h" x="-6" y="-6" width="721.6" height="174"/>
+  <g fill="var(--accent)" fill-opacity=".18" stroke="var(--accent)" stroke-width=".8">
+    <rect x="-40.5" y="60.75" width="40.5" height="40.5"/>
+    <rect x="709.6" y="60.75" width="40.5" height="40.5"/>
+    <rect x="334.55" y="-40.5" width="40.5" height="40.5"/>
+    <rect x="334.55" y="162" width="40.5" height="40.5"/>
+  </g>
+  <g font-size="14" fill="var(--accent)" font-family="Inter,sans-serif" text-anchor="middle">
+    <text x="-20.25" y="86">x</text><text x="729.85" y="86">x</text>
+    <text x="354.8" y="-15.25">x</text><text x="354.8" y="187.25">x</text>
+  </g>
+</svg></div>
+<div><p>Un espace libre entoure toujours le logo. Il vaut <b>x</b>, soit un quart de la hauteur du symbole, sur les quatre côtés.</p>
+<p>Rien n'entre dans cette zone : ni texte, ni bord de page, ni autre logo, ni photo chargée.</p>
+<p>La même règle vaut pour le symbole seul, le logotype seul et le monogramme.</p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>8 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Tailles minimales</h2><div class="body">
+<div class="g4">
+<figure class="tile white"><div class="tv" style="height:110px"><svg style="width:25mm;color:var(--primary)" viewBox="0 0 100 24"><use href="#logo-h" width="100" height="24"/></svg></div><figcaption><b>Impression</b>25 mm de large pour le logo primaire.</figcaption></figure>
+<figure class="tile white"><div class="tv" style="height:110px"><svg width="120" height="29" style="color:var(--primary)"><use href="#logo-h"/></svg></div><figcaption><b>Écran</b>120 px de large pour le logo primaire.</figcaption></figure>
+<figure class="tile white"><div class="tv" style="height:110px;gap:18px"><svg width="16" height="16" style="color:var(--primary)"><use href="#mark"/></svg><svg width="32" height="32" style="color:var(--primary)"><use href="#mark"/></svg></div><figcaption><b>Symbole seul</b>16 px au minimum (favicon), 32 px pour un confort de lecture.</figcaption></figure>
+<figure class="tile white"><div class="tv" style="height:110px"><svg width="32" height="32"><use href="#icon"/></svg></div><figcaption><b>Icône réseaux</b>32 px au minimum. En dessous, utiliser le symbole seul.</figcaption></figure>
+</div>
+<p class="note2">Les tailles ci-dessus sont montrées à l'échelle réelle. En dessous du minimum, les lettres s'épaississent et le satellite se confond avec le cercle.</p></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>9 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Versions couleur</h2><div class="body">
+<div class="g3"><figure class="tile white" style="color:var(--primary);"><div class="tv"><svg width="230" height="55"><use href="#logo-h"/></svg></div><figcaption><b>Couleur sur fond clair</b>Version de référence.</figcaption></figure><figure class="tile prim" style="color:var(--bg);"><div class="tv"><svg width="230" height="55"><use href="#logo-h"/></svg></div><figcaption><b>Crème sur bleu nuit</b>Fond sombre ou photo sombre.</figcaption></figure><figure class="tile white" style="color:#000;--sat:#000;"><div class="tv"><svg width="230" height="55"><use href="#logo-h"/></svg></div><figcaption><b>Noir 100 %</b>Fax, tampon, gravure, presse.</figcaption></figure><figure class="tile dark" style="color:#fff;--sat:#fff;"><div class="tv"><svg width="230" height="55"><use href="#logo-h"/></svg></div><figcaption><b>Blanc 100 %</b>Fond noir ou couleur foncée.</figcaption></figure><figure class="tile ocre" style="color:var(--dark);--sat:var(--dark);"><div class="tv"><svg width="100" height="100"><use href="#mark"/></svg></div><figcaption><b>Symbole sur ocre</b>Encre sur aplat ocre.</figcaption></figure><figure class="tile orange" style="color:var(--primary);--sat:var(--primary);"><div class="tv"><svg width="100" height="100"><use href="#mark"/></svg></div><figcaption><b>Symbole sur orange</b>Bleu nuit, satellite de même teinte.</figcaption></figure></div><p class="note2">En version noire ou blanche, le satellite prend la couleur du reste : il ne reste jamais orange seul.</p></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>10 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Le logo</span></div><h2>Ce qu'il ne faut pas faire</h2><div class="body"><div class="g3"><figure class="tile bad white"><div class="tv"><div style="transform:scale(1.35,.7)"><svg width="210" height="50" style="color:var(--primary)"><use href="#logo-h"/></svg></div></div><span class="x"></span><figcaption><b>Déformer</b></figcaption></figure><figure class="tile bad white"><div class="tv"><div style=""><svg width="210" height="50" style="color:#2a9d3f;--sat:#7b2cbf"><use href="#logo-h"/></svg></div></div><span class="x"></span><figcaption><b>Changer les couleurs</b></figcaption></figure><figure class="tile bad white"><div class="tv"><div style="filter:drop-shadow(5px 6px 4px rgba(0,0,0,.45))"><svg width="210" height="50" style="color:var(--primary)"><use href="#logo-h"/></svg></div></div><span class="x"></span><figcaption><b>Ajouter une ombre</b></figcaption></figure><figure class="tile bad white"><div class="tv"><div style="transform:rotate(-14deg)"><svg width="210" height="50" style="color:var(--primary)"><use href="#logo-h"/></svg></div></div><span class="x"></span><figcaption><b>Pivoter</b></figcaption></figure><figure class="tile bad white"><div class="tv"><div style=""><svg width="90" height="90" style="color:var(--primary)"><use href="#mark-bad"/></svg></div></div><span class="x"></span><figcaption><b>Séparer le satellite</b></figcaption></figure><figure class="tile bad white"><div class="tv"><div style="padding:14px;background:repeating-linear-gradient(45deg,#e8602c 0 8px,#2a9d8f 8px 16px,#e9c46a 16px 24px)"><svg width="210" height="50" style="color:var(--primary)"><use href="#logo-h"/></svg></div></div><span class="x"></span><figcaption><b>Poser sur un fond chargé</b></figcaption></figure></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>11 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Les couleurs</span></div><h2>La palette</h2><div class="body">
+<div class="swatches">
+<div style="flex:4;background:var(--primary);color:#fff"><b>Bleu nuit</b>Primaire<br>#14283F<br>RGB 20 40 63<br>CMYK 68 37 0 75</div>
+<div style="flex:2;background:var(--secondary);color:var(--dark)"><b>Ocre</b>Secondaire<br>#B88B54<br>RGB 184 139 84<br>CMYK 0 24 54 28</div>
+<div style="flex:1.4;background:var(--accent);color:var(--dark)"><b>Orange borne</b>Accent<br>#E8602C<br>RGB 232 96 44<br>CMYK 0 59 81 9</div>
+<div style="flex:1.4;background:var(--dark);color:#fff"><b>Encre</b>Texte<br>#1B1F24<br>RGB 27 31 36<br>CMYK 25 14 0 86</div>
+<div style="flex:1.4;background:var(--steel);color:#fff"><b>Acier</b>Texte secondaire<br>#59636F<br>RGB 89 99 111<br>CMYK 20 11 0 56</div>
+<div style="flex:1.4;background:var(--light)"><b>Sable</b>Fond<br>#E7E1D3<br>RGB 231 225 211<br>CMYK 0 3 9 9</div>
+<div style="flex:1.4;background:var(--bg);box-shadow:inset 0 0 0 1px #0002"><b>Crème</b>Fond<br>#F7F4EC<br>RGB 247 244 236<br>CMYK 0 1 4 3</div></div>
+<p class="note2">Le CMYK est une conversion mathématique sans profil ICC : à faire valider par l'imprimeur (profil FOGRA39 conseillé). Pantone : le plus proche est à choisir sur nuancier, aucune référence n'est donnée ici.</p></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>12 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Les couleurs</span></div><h2>Proportions et paires de texte</h2><div class="body">
+<div class="prop"><div style="flex:40;background:var(--primary);color:#fff">Bleu nuit 40 %</div><div style="flex:35;background:var(--bg);box-shadow:inset 0 0 0 1px #0002">Crème et sable 35 %</div><div style="flex:12;background:var(--secondary)">Ocre 12 %</div><div style="flex:8;background:var(--dark);color:#fff">Encre 8 %</div><div style="flex:5;background:var(--accent)">5 %</div></div>
+<div class="two" style="margin-top:22px"><table class="tbl"><tr><th>Paire autorisée</th><th>Contraste</th><th>Pour</th></tr>
+<tr><td>Encre sur crème</td><td>15,07 : 1</td><td>texte courant</td></tr>
+<tr><td>Bleu nuit sur crème</td><td>13,6 : 1</td><td>titres, logo</td></tr>
+<tr><td>Acier sur crème</td><td>5,56 : 1</td><td>légendes</td></tr>
+<tr><td>Ocre sur bleu nuit</td><td>4,88 : 1</td><td>texte clair sur fond sombre</td></tr>
+<tr><td>Encre sur orange</td><td>4,84 : 1</td><td>boutons</td></tr></table>
+<table class="tbl"><tr><th>À éviter</th><th>Contraste</th><th>Pourquoi</th></tr>
+<tr><td>Orange sur crème</td><td>3,11 : 1</td><td>gros titres seulement</td></tr>
+<tr><td>Ocre sur crème</td><td>2,79 : 1</td><td>jamais pour du texte</td></tr>
+<tr><td>Acier sur bleu nuit</td><td>2,45 : 1</td><td>illisible</td></tr>
+<tr><td>Ocre sur orange</td><td>1,12 : 1</td><td>aucune lecture</td></tr></table></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>13 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Typographie</span></div><h2>Deux familles</h2><div class="body">
+<div class="two"><div style="font-family:var(--display)"><div class="aa">Aa</div><small>JOST · 400 / 500 / 600 · licence OFL</small>
+<p class="alpha" style="font-weight:500">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; @ € FCFA % ( ) ! ?</p>
+<p class="use">Titres, chiffres mis en avant, légendes de plan.</p></div>
+<div><div class="aa" style="font-family:var(--body);font-weight:500">Aa</div><small>INTER · 400 / 500 / 600 · licence OFL</small>
+<p class="alpha" style="font-family:var(--body)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; @ € FCFA % ( ) ! ?</p>
+<p class="use">Textes courants, tableaux, devis, interface.</p></div></div>
+<p class="note2">Web : <code>font-family: 'Jost', 'Century Gothic', system-ui, sans-serif</code> pour les titres, <code>'Inter', system-ui, sans-serif</code> pour le texte. Le logotype n'est pas une police : on utilise toujours les fichiers.</p></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>14 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Typographie</span></div><h2>Hiérarchie</h2><div class="body">
+<table class="tbl hier"><tr><th>Niveau</th><th>Police</th><th>Graisse</th><th>Taille web</th><th>Interligne</th><th>Exemple</th></tr>
+<tr><td>H1</td><td>Jost</td><td>500</td><td>56 px</td><td>1,1</td><td style="font:500 30px/1.1 Jost">Plan de bornage</td></tr>
+<tr><td>H2</td><td>Jost</td><td>500</td><td>36 px</td><td>1,2</td><td style="font:500 24px/1.2 Jost">Les limites de la parcelle</td></tr>
+<tr><td>H3</td><td>Inter</td><td>600</td><td>22 px</td><td>1,3</td><td style="font:600 18px/1.3 Inter">Points relevés sur le terrain</td></tr>
+<tr><td>Texte</td><td>Inter</td><td>400</td><td>17 px</td><td>1,55</td><td style="font:400 15px/1.5 Inter">Chaque borne est mesurée deux fois.</td></tr>
+<tr><td>Légende</td><td>Inter</td><td>500</td><td>13 px</td><td>1,4</td><td style="font:500 12px/1.4 Inter;letter-spacing:.02em;color:var(--steel)">Exemple · Échelle 1/500</td></tr></table>
+<p class="note2">Titres en bleu nuit, texte en encre, légendes en acier. Pas de texte en orange ou en ocre sur fond clair. Tailles d'impression : texte courant 10 à 11 pt minimum.</p></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>15 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Éléments graphiques</span></div><h2>Courbes de niveau, point et filets</h2><div class="body">
+<div class="two"><div class="art"><svg viewBox="0 0 420 330" width="420" height="330"><ellipse cx="210" cy="165" rx="24" ry="16" transform="rotate(-18.0 210 165)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="212" cy="163.5" rx="50" ry="34" transform="rotate(-15.5 212 163.5)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="214" cy="162" rx="78" ry="54" transform="rotate(-13.0 214 162)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="216" cy="160.5" rx="108" ry="76" transform="rotate(-10.5 216 160.5)" fill="none" stroke="#B88B54" stroke-width="1.4"/><ellipse cx="218" cy="159" rx="140" ry="100" transform="rotate(-8.0 218 159)" fill="none" stroke="#B88B54" stroke-width="0.8"/><ellipse cx="220" cy="157.5" rx="172" ry="124" transform="rotate(-5.5 220 157.5)" fill="none" stroke="#B88B54" stroke-width="0.8"/></svg></div>
+<div><h3>Courbes de niveau</h3><p>Lignes fines ocre, de 0,8 à 1,4 px, qui encerclent un point. Elles servent de fond sur les couvertures et les cartouches. Jamais derrière du texte courant.</p>
+<h3>Le point orange</h3><p>Un petit disque orange marque l'essentiel : un repère sur un plan, un chiffre clé, un bouton.</p>
+<h3>Photo et illustration</h3><p>Terrain en lumière rasante, instruments en gros plan, équipes en gilet orange, cadres droits. Pas de globe ni de satellite de banque d'images. Illustrations : plans, coupes, courbes fines.</p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>16 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Éléments graphiques</span></div><h2>Le ton</h2><div class="body">
+<div class="two"><div><h3>Trois principes</h3>
+<ol class="vals"><li>Dire le chiffre exact, avec son unité.</li><li>Parler simple : un mot technique s'explique une fois.</li><li>Rassurer sans promettre l'impossible.</li></ol>
+<table class="tbl" style="margin-top:14px"><tr><th>À employer</th><th>À éviter</th></tr><tr><td>borne, limite, parcelle, plan, repère, mesure</td><td>solutions innovantes, révolutionnaire, de pointe, leader</td></tr></table></div>
+<div><h3>Avant, après</h3>
+<div class="ba"><small>Avant</small><p>Nous offrons des solutions topographiques innovantes et de pointe.</p></div>
+<div class="ba ok"><small>Après</small><p>Nous posons les bornes de votre parcelle et vous remettons un plan.</p></div>
+<p class="note2">Exemple de ton. À adapter aux prestations réellement proposées.</p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>17 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Applications</span></div><h2>Papeterie</h2><div class="body">
+<div class="apps"><div><div class="mock card1 prim" style="color:var(--bg)"><svg width="72" height="72"><use href="#mark"/></svg><small>TOPO-GLONASS.EXEMPLE</small></div>
+<div class="mock card1 white" style="color:var(--primary);margin-top:14px"><svg width="170" height="41"><use href="#logo-h"/></svg><div class="cc"><b>Prénom NOM</b><br>Géomètre-topographe<br>+228 00 00 00 00</div></div>
+<p class="cap">Carte de visite 85 × 55 mm, fond perdu 3 mm, zone de sécurité 4 mm. Recto bleu nuit, verso blanc.</p></div>
+<div><div class="mock a4" style="color:var(--primary)"><svg width="150" height="36"><use href="#logo-h"/></svg><div class="lines"><i></i><i></i><i></i><i></i></div></div>
+<p class="cap">En-tête A4, marges 20 à 25 mm. Pied de page avec mentions légales (RCCM, NIF, adresse) si elles sont fournies.</p></div>
+<div><div class="mock env" style="color:var(--primary)"><svg width="150" height="36"><use href="#logo-h"/></svg><span style="display:block;height:5px;width:60px;background:var(--secondary);margin-top:60px"></span></div>
+<p class="cap">Enveloppe DL 110 × 220 mm. Signature e-mail : 600 px de large au maximum, logo en PNG, texte en vrai texte.</p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>18 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Applications</span></div><h2>Numérique</h2><div class="body">
+<div class="apps2"><div><div class="mock site"><div class="sh" style="color:var(--primary)"><svg width="140" height="34"><use href="#logo-h"/></svg><small>Services · Contact</small></div><div class="sb"><p>Votre terrain, au centimètre près.</p></div></div>
+<p class="cap">Site : logo horizontal en en-tête, 120 px de large au minimum.</p></div>
+<div class="ico"><div class="av"><svg width="64" height="64"><use href="#mark"/></svg></div><p class="cap">Profil 400 × 400 px, affiché en cercle : marge de 20 %.</p>
+<div class="appi"><svg width="92" height="92"><use href="#icon"/></svg></div><p class="cap">Icône d'application 1024 × 1024 px, sans transparence.</p></div>
+<div class="ico"><div class="banner" style="color:var(--bg)"><svg width="230" height="55"><use href="#logo-h"/></svg></div><p class="cap">Bannière LinkedIn 1584 × 396 px. Logo au centre, hors des 150 px de chaque bord.</p>
+<div class="post"><svg width="64" height="64" style="color:var(--bg)"><use href="#mark"/></svg></div><p class="cap">Publication 1080 × 1080 px. Favicon : 32 et 16 px, depuis le symbole.</p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>19 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Applications</span></div><h2>Terrain et plans</h2><div class="body">
+<div class="apps3"><div><!-- Gilet de chantier -->
+    <svg viewBox="0 0 400 420" width="250">
+      <defs><clipPath id="vest"><path d="M120 20 L170 20 L200 90 L230 20 L280 20 L300 110 L320 400 L80 400 L100 110 Z"/></clipPath></defs>
+      <path d="M120 20 L170 20 L200 90 L230 20 L280 20 L300 110 L320 400 L80 400 L100 110 Z" fill="var(--accent)"/>
+      <g clip-path="url(#vest)" fill="var(--light)">
+        <rect x="60" y="300" width="300" height="26"/>
+        <rect x="128" y="0" width="20" height="420"/>
+        <rect x="252" y="0" width="20" height="420"/>
+      </g>
+      <g style="color:var(--primary);--sat:var(--primary)"><svg x="182" y="120" width="58" height="58"><use href="#mark"/></svg></g>
+      <path d="M170 20 L200 90 L230 20" fill="none" stroke="var(--primary)" stroke-width="5" stroke-linejoin="round"/>
+    </svg>
+    <p class="cap">Gilet orange : symbole de 7 à 9 cm de large, côté cœur, en bleu nuit. Le nom complet peut figurer dans le dos.</p></div>
+<div><div class="badge1"><div class="bh"><svg width="52" height="52" style="color:var(--bg)"><use href="#mark"/></svg></div><div class="bp"></div><b>Prénom NOM</b><small>Géomètre-topographe</small></div>
+<p class="cap">Badge CR80 85,6 × 54 mm : photo, nom, fonction, logo.</p></div>
+<div><!-- Cartouche de plan -->
+    <svg viewBox="0 0 360 420" width="270" style="box-shadow:0 14px 26px -10px rgba(0,0,0,.3)">
+      <rect width="360" height="420" fill="#fff"/>
+      <rect x="14" y="14" width="332" height="392" fill="none" stroke="var(--primary)" stroke-width="1.5"/>
+      <g transform="translate(0 20)" clip-path="url(#plan)"><ellipse cx="175" cy="150" rx="30" ry="20" transform="rotate(-18.0 175 150)" fill="none" stroke="#B88B54" stroke-width="0.8"/>
+<ellipse cx="178" cy="148" rx="60" ry="42" transform="rotate(-15.5 178 148)" fill="none" stroke="#B88B54" stroke-width="0.8"/>
+<ellipse cx="181" cy="146" rx="92" ry="66" transform="rotate(-13.0 181 146)" fill="none" stroke="#B88B54" stroke-width="0.8"/>
+<ellipse cx="184" cy="144" rx="126" ry="92" transform="rotate(-10.5 184 144)" fill="none" stroke="#B88B54" stroke-width="0.8"/>
+<ellipse cx="187" cy="142" rx="162" ry="120" transform="rotate(-8.0 187 142)" fill="none" stroke="#B88B54" stroke-width="1.4"/>
+<ellipse cx="190" cy="140" rx="200" ry="150" transform="rotate(-5.5 190 140)" fill="none" stroke="#B88B54" stroke-width="0.8"/></g>
+      <defs><clipPath id="plan"><rect x="15" y="15" width="330" height="250"/></clipPath></defs>
+      <polygon points="120,110 230,92 262,170 168,214 112,172" fill="none" stroke="var(--primary)" stroke-width="2"/>
+      <g fill="var(--accent)"><rect x="116" y="106" width="8" height="8"/><rect x="226" y="88" width="8" height="8"/><rect x="258" y="166" width="8" height="8"/><rect x="164" y="210" width="8" height="8"/><rect x="108" y="168" width="8" height="8"/></g>
+      <rect x="14" y="290" width="332" height="116" fill="none" stroke="var(--primary)" stroke-width="1.5"/>
+      <line x1="150" y1="290" x2="150" y2="406" stroke="var(--primary)"/>
+      <line x1="14" y1="348" x2="346" y2="348" stroke="var(--primary)"/>
+      <svg x="28" y="302" width="108" height="26" style="color:var(--primary)"><use href="#logo-h"/></svg>
+      <text x="28" y="372" font-size="11" fill="var(--steel)" font-family="Inter,sans-serif">PLAN DE BORNAGE</text>
+      <text x="28" y="392" font-size="10" fill="var(--steel)" font-family="Inter,sans-serif">Exemple · Échelle 1/500</text>
+      <text x="164" y="312" font-size="10" fill="var(--steel)" font-family="Inter,sans-serif">Parcelle n° 000 (exemple)</text>
+      <text x="164" y="332" font-size="10" fill="var(--steel)" font-family="Inter,sans-serif">Kpalimé · Togo</text>
+      <text x="164" y="372" font-size="10" fill="var(--steel)" font-family="Inter,sans-serif">Dressé par : Prénom NOM</text>
+      <g stroke="var(--primary)" stroke-width="2"><line x1="164" y1="392" x2="244" y2="392"/><line x1="164" y1="387" x2="164" y2="397"/><line x1="204" y1="389" x2="204" y2="395"/><line x1="244" y1="387" x2="244" y2="397"/></g>
+      <text x="252" y="396" font-size="9" fill="var(--steel)" font-family="Inter,sans-serif">0   20 m</text>
+    </svg><p class="cap">Cartouche de plan : logo en bas à gauche, contours ocre, points de repère en orange.</p></div></div>
+<p class="note2">Véhicule : logo lisible à 30 m, grands aplats de bleu nuit, numéro de téléphone en gros caractères, aucun petit texte.</p></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>20 / 21</span></div></section><section class="page"><div class="head"><span>TOPO GLONASS · Charte graphique</span><span>Fichiers</span></div><h2>Fichiers et validation</h2><div class="body">
+<div class="two"><div><pre class="tree">BRAND_IDENTITY/
+├─ 01_LOGO/
+│  ├─ SVG/                   12 fichiers vectoriels
+│  ├─ PNG_transparent/       512 px, favicons 32 et 16 px
+│  ├─ PNG_haute_resolution/  3000 px
+│  └─ source/build_logo.py   source unique du dessin
+├─ 02_COLOR_PALETTE/         palette.md, .json, .svg
+├─ 07_BRAND_GUIDELINES/      stratégie, charte (PDF)
+└─ 08_PRESENTATION/          planche de présentation</pre></div>
+<div><h3>Nommer un fichier</h3><p><b>topo-glonass_logo_primaire_couleur.svg</b><br>nom de marque, objet, variante, version de couleur.</p>
+<h3>Quel format choisir</h3><p>SVG pour l'impression et le web. PNG transparent pour les présentations. PNG 3000 px pour les grands formats.</p>
+<h3>Validation</h3><p>Tout nouveau support passe par une personne désignée avant diffusion.<br><b>[Nom et contact à compléter]</b></p></div></div></div><div class="foot"><span>Version 1.0 · décembre 2026</span><span>21 / 21</span></div></section>
+</body></html>
