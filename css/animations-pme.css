@@ -22,7 +22,7 @@ html.ap-doux { scroll-padding-top: var(--ap-entete, 88px); }
 
 /* 7. Menu déroulant (grand écran ; sur téléphone seul le lien principal reste) */
 .ap-deroule { position: relative; display: inline-flex; align-items: center; }
-html:not(.ap-bureau) .ap-deroule { display: contents; } /* téléphone : le lien reste un lien du menu comme les autres */
+html:not(.ap-bureau) .ap-deroule { display: flex; flex-direction: column; align-items: stretch; } /* pas de display: contents : Safari le gère mal */ /* téléphone : le lien reste un lien du menu comme les autres */
 .ap-deroule-btn { display: none; }
 .ap-deroule-menu { display: none; }
 /* variante « plat » : sur téléphone, les sous-liens restent dans le menu comme des liens ordinaires */

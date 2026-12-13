@@ -94,7 +94,7 @@ p { margin: 0 0 1em; }
 }
 
 /* Accueil */
-.hero { position: relative; min-height: min(100svh, 860px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: var(--marine); }
+.hero { position: relative; min-height: 640px; min-height: min(100svh, 860px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: var(--marine); }
 .hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 35% center; transform: scaleX(-1); }
 .hero-voile { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 63, .3) 0%, rgba(20, 40, 63, .55) 45%, rgba(20, 40, 63, .92) 100%), var(--courbes); background-size: cover, 520px; }
 @media (min-width: 980px) { .hero-voile { background: linear-gradient(90deg, rgba(20, 40, 63, .92) 0%, rgba(20, 40, 63, .7) 42%, rgba(20, 40, 63, .1) 75%), linear-gradient(0deg, rgba(20, 40, 63, .6), transparent 40%), var(--courbes); background-size: cover, cover, 520px; } }
@@ -154,9 +154,10 @@ section:not(.hero) { padding: 72px 0; }
 .faq { background: var(--blanc); }
 .faq-grille { display: grid; gap: 8px; }
 .faq details { border-bottom: 1px solid var(--trait); }
-.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; font: 500 1.15rem/1.35 var(--titre); color: var(--marine); }
+.faq summary { cursor: pointer; list-style: none; display: block; position: relative; padding: 18px 36px 18px 0; font: 500 1.15rem/1.35 var(--titre); color: var(--marine); }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; flex: none; font-size: 1.4rem; line-height: 1; color: var(--marine); transition: transform .25s; }
+.faq summary::marker { content: ""; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 18px; font-size: 1.4rem; line-height: 1; color: var(--marine); transition: transform .25s; }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { color: var(--gris); padding-bottom: 8px; }
 
