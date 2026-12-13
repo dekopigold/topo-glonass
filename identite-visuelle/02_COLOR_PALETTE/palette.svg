@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 300" font-family="Inter, Arial, sans-serif">
+<rect x="0" y="0" width="220" height="300" fill="#14283F"/>
+<text x="16" y="208" fill="#FFFFFF" font-size="14" font-weight="700">PRIMAIRE</text>
+<text x="16" y="230" fill="#FFFFFF" font-size="14" font-weight="400">#14283F</text>
+<text x="16" y="252" fill="#FFFFFF" font-size="14" font-weight="400">RGB 20 40 63</text>
+<text x="16" y="274" fill="#FFFFFF" font-size="14" font-weight="400">CMYK 68 37 0 75</text>
+<rect x="220" y="0" width="220" height="300" fill="#B88B54"/>
+<text x="236" y="208" fill="#FFFFFF" font-size="14" font-weight="700">SECONDAIRE</text>
+<text x="236" y="230" fill="#FFFFFF" font-size="14" font-weight="400">#B88B54</text>
+<text x="236" y="252" fill="#FFFFFF" font-size="14" font-weight="400">RGB 184 139 84</text>
+<text x="236" y="274" fill="#FFFFFF" font-size="14" font-weight="400">CMYK 0 24 54 28</text>
+<rect x="440" y="0" width="220" height="300" fill="#E8602C"/>
+<text x="456" y="208" fill="#FFFFFF" font-size="14" font-weight="700">ACCENT</text>
+<text x="456" y="230" fill="#FFFFFF" font-size="14" font-weight="400">#E8602C</text>
+<text x="456" y="252" fill="#FFFFFF" font-size="14" font-weight="400">RGB 232 96 44</text>
+<text x="456" y="274" fill="#FFFFFF" font-size="14" font-weight="400">CMYK 0 59 81 9</text>
+<rect x="660" y="0" width="220" height="300" fill="#1B1F24"/>
+<text x="676" y="208" fill="#FFFFFF" font-size="14" font-weight="700">NEUTRE-FONCE</text>
+<text x="676" y="230" fill="#FFFFFF" font-size="14" font-weight="400">#1B1F24</text>
+<text x="676" y="252" fill="#FFFFFF" font-size="14" font-weight="400">RGB 27 31 36</text>
+<text x="676" y="274" fill="#FFFFFF" font-size="14" font-weight="400">CMYK 25 14 0 86</text>
+<rect x="880" y="0" width="220" height="300" fill="#59636F"/>
+<text x="896" y="208" fill="#FFFFFF" font-size="14" font-weight="700">NEUTRE-ACIER</text>
+<text x="896" y="230" fill="#FFFFFF" font-size="14" font-weight="400">#59636F</text>
+<text x="896" y="252" fill="#FFFFFF" font-size="14" font-weight="400">RGB 89 99 111</text>
+<text x="896" y="274" fill="#FFFFFF" font-size="14" font-weight="400">CMYK 20 11 0 56</text>
+<rect x="1100" y="0" width="220" height="300" fill="#E7E1D3"/>
+<text x="1116" y="208" fill="#111111" font-size="14" font-weight="700">NEUTRE-CLAIR</text>
+<text x="1116" y="230" fill="#111111" font-size="14" font-weight="400">#E7E1D3</text>
+<text x="1116" y="252" fill="#111111" font-size="14" font-weight="400">RGB 231 225 211</text>
+<text x="1116" y="274" fill="#111111" font-size="14" font-weight="400">CMYK 0 3 9 9</text>
+<rect x="1320" y="0" width="220" height="300" fill="#F7F4EC"/>
+<text x="1336" y="208" fill="#111111" font-size="14" font-weight="700">FOND</text>
+<text x="1336" y="230" fill="#111111" font-size="14" font-weight="400">#F7F4EC</text>
+<text x="1336" y="252" fill="#111111" font-size="14" font-weight="400">RGB 247 244 236</text>
+<text x="1336" y="274" fill="#111111" font-size="14" font-weight="400">CMYK 0 1 4 3</text>
+</svg>

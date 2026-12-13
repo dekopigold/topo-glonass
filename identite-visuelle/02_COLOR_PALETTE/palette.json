@@ -1,0 +1,238 @@
+{
+  "brand": "TOPO GLONASS",
+  "colors": [
+    {
+      "role": "primaire",
+      "hex": "#14283F",
+      "rgb": [
+        20,
+        40,
+        63
+      ],
+      "cmyk": [
+        68,
+        37,
+        0,
+        75
+      ]
+    },
+    {
+      "role": "secondaire",
+      "hex": "#B88B54",
+      "rgb": [
+        184,
+        139,
+        84
+      ],
+      "cmyk": [
+        0,
+        24,
+        54,
+        28
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#E8602C",
+      "rgb": [
+        232,
+        96,
+        44
+      ],
+      "cmyk": [
+        0,
+        59,
+        81,
+        9
+      ]
+    },
+    {
+      "role": "neutre-fonce",
+      "hex": "#1B1F24",
+      "rgb": [
+        27,
+        31,
+        36
+      ],
+      "cmyk": [
+        25,
+        14,
+        0,
+        86
+      ]
+    },
+    {
+      "role": "neutre-acier",
+      "hex": "#59636F",
+      "rgb": [
+        89,
+        99,
+        111
+      ],
+      "cmyk": [
+        20,
+        11,
+        0,
+        56
+      ]
+    },
+    {
+      "role": "neutre-clair",
+      "hex": "#E7E1D3",
+      "rgb": [
+        231,
+        225,
+        211
+      ],
+      "cmyk": [
+        0,
+        3,
+        9,
+        9
+      ]
+    },
+    {
+      "role": "fond",
+      "hex": "#F7F4EC",
+      "rgb": [
+        247,
+        244,
+        236
+      ],
+      "cmyk": [
+        0,
+        1,
+        4,
+        3
+      ]
+    }
+  ],
+  "contrast": [
+    {
+      "a": "neutre-fonce",
+      "b": "fond",
+      "ratio": 15.07,
+      "wcag": "AAA"
+    },
+    {
+      "a": "primaire",
+      "b": "fond",
+      "ratio": 13.6,
+      "wcag": "AAA"
+    },
+    {
+      "a": "neutre-fonce",
+      "b": "neutre-clair",
+      "ratio": 12.7,
+      "wcag": "AAA"
+    },
+    {
+      "a": "primaire",
+      "b": "neutre-clair",
+      "ratio": 11.46,
+      "wcag": "AAA"
+    },
+    {
+      "a": "neutre-acier",
+      "b": "fond",
+      "ratio": 5.56,
+      "wcag": "AA"
+    },
+    {
+      "a": "secondaire",
+      "b": "neutre-fonce",
+      "ratio": 5.41,
+      "wcag": "AA"
+    },
+    {
+      "a": "primaire",
+      "b": "secondaire",
+      "ratio": 4.88,
+      "wcag": "AA"
+    },
+    {
+      "a": "accent",
+      "b": "neutre-fonce",
+      "ratio": 4.84,
+      "wcag": "AA"
+    },
+    {
+      "a": "neutre-acier",
+      "b": "neutre-clair",
+      "ratio": 4.68,
+      "wcag": "AA"
+    },
+    {
+      "a": "primaire",
+      "b": "accent",
+      "ratio": 4.37,
+      "wcag": "AA gros texte"
+    },
+    {
+      "a": "accent",
+      "b": "fond",
+      "ratio": 3.11,
+      "wcag": "AA gros texte"
+    },
+    {
+      "a": "secondaire",
+      "b": "fond",
+      "ratio": 2.79,
+      "wcag": "Échec"
+    },
+    {
+      "a": "neutre-fonce",
+      "b": "neutre-acier",
+      "ratio": 2.71,
+      "wcag": "Échec"
+    },
+    {
+      "a": "accent",
+      "b": "neutre-clair",
+      "ratio": 2.62,
+      "wcag": "Échec"
+    },
+    {
+      "a": "primaire",
+      "b": "neutre-acier",
+      "ratio": 2.45,
+      "wcag": "Échec"
+    },
+    {
+      "a": "secondaire",
+      "b": "neutre-clair",
+      "ratio": 2.35,
+      "wcag": "Échec"
+    },
+    {
+      "a": "secondaire",
+      "b": "neutre-acier",
+      "ratio": 1.99,
+      "wcag": "Échec"
+    },
+    {
+      "a": "accent",
+      "b": "neutre-acier",
+      "ratio": 1.79,
+      "wcag": "Échec"
+    },
+    {
+      "a": "neutre-clair",
+      "b": "fond",
+      "ratio": 1.19,
+      "wcag": "Échec"
+    },
+    {
+      "a": "secondaire",
+      "b": "accent",
+      "ratio": 1.12,
+      "wcag": "Échec"
+    },
+    {
+      "a": "primaire",
+      "b": "neutre-fonce",
+      "ratio": 1.11,
+      "wcag": "Échec"
+    }
+  ]
+}

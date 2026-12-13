@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 721.6 174" role="img" aria-label="TOPO GLONASS">
+<title>TOPO GLONASS</title>
+<defs><clipPath id="cap"><rect x="-20" y="0" width="3000" height="100"/></clipPath></defs>
+<g transform="translate(-20.78 -20.78) scale(0.85)">
+<path d="M170.47 47.91A88 88 0 1 0 208 120H120" fill="none" stroke="#14283F" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="120" cy="120" r="15" fill="#14283F"/>
+<circle cx="198.41" cy="80.05" r="12" fill="#E8602C"/>
+</g>
+<g transform="translate(200 0) scale(0.7)">
+<g clip-path="url(#cap)" fill="none" stroke="#14283F" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M0 7H80M40 0V100"/>
+<path transform="translate(104 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(228 0)" d="M7 0V100M7 7H44A25 25 0 0 1 44 57H7"/>
+<path transform="translate(328 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+</g>
+</g>
+<g transform="translate(200 92) scale(0.7)">
+<g clip-path="url(#cap)" fill="none" stroke="#14283F" stroke-width="14" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+<path transform="translate(0 0)" d="M74.66 14.78A43 43 0 1 0 93 50H52"/>
+<path transform="translate(124 0)" d="M7 0V100M0 93H64"/>
+<path transform="translate(212 0)" d="M7 50A43 43 0 1 1 93 50A43 43 0 1 1 7 50Z"/>
+<path transform="translate(336 0)" d="M7 0V100M77 0V100M7 -4L77 104"/>
+<path transform="translate(444 0)" d="M-5 110L48 0L101 110M16 70H80"/>
+<path transform="translate(564 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+<path transform="translate(658 0)" d="M57.94 16.17A28 21.5 0 1 0 35 50A28 21.5 0 1 1 12.06 83.83"/>
+</g>
+</g>
+</svg>
