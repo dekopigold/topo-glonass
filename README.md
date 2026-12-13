@@ -40,9 +40,13 @@ Les textes fixes (accueil, à propos) sont dans `index.html`.
 - [ ] Liste réelle des services : le service drone est marqué « à confirmer »
 - [ ] Délai de devis (le site dit « 48 h, à confirmer ») et fourchettes de prix si le client veut les afficher
 - [ ] Zone d'intervention (Kpalimé seulement, région des Plateaux, tout le Togo ?)
-- [ ] Logo officiel (SVG ou PNG transparent) : `img/logo.svg` est un logo provisoire
+- [ ] Faire valider le logo et la charte graphique par le client (`img/logo.svg`, `img/logo-clair.svg` et `img/favicon.svg` viennent de la charte)
 - [ ] Vraies photos de l'équipe, du matériel et de chantiers, pour remplacer les photos Unsplash
 - [ ] Réseaux sociaux (Facebook, TikTok, LinkedIn)
+
+## Charte graphique
+
+Le site suit la charte de l'identité visuelle : bleu nuit `#14283F`, crème `#F7F4EC`, ocre `#B88B54` pour les filets et courbes de niveau, orange `#E8602C` réservé aux boutons et aux repères. Titres en Jost, texte en Inter. Le texte sur les boutons orange est en encre `#1B1F24` (contraste 4,84 : 1) ; l'orange et l'ocre ne servent jamais de couleur de texte sur fond clair. Les couleurs sont dans les variables en tête de `css/style.css`.
 
 ## Images
 
